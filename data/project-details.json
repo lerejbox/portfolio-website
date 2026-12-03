@@ -422,7 +422,7 @@
         },
         {
           "type": "paragraph",
-          "content": "The solution applies Retrieval-Augmented Generation (RAG) and large language models (LLMs) on Dataiku DSS to search each supplier's documents for every requirement and assess compliance. Every quote the LLM cites is verified against its source document before it is shown, so evaluators never see a fabricated citation. A human-in-the-loop (HITL) review dashboard lets evaluation teams check the evidence, record their decisions and publish a shared evaluation together. Its alpha release is in use by evaluators."
+          "content": "The solution applies Retrieval-Augmented Generation (RAG) and large language models (LLMs) on Dataiku DSS to search each supplier's documents for every requirement and assess compliance. Every quote the LLM cites is verified against its source document before it is shown, so evaluators never see a fabricated citation. A human-in-the-loop (HITL) review dashboard lets evaluation teams check the evidence, record their decisions and publish a shared evaluation together. It was developed in close collaboration with evaluators through iterative feedback."
         },
         {
           "type": "note",
@@ -466,7 +466,7 @@
       },
       "additionalImages": [],
       "keyContributions": [
-        "<strong>Owned</strong> the project solo, end to end: requirements, architecture, development, testing and on-prem delivery, from the RAG pipeline to the review dashboard.",
+        "<strong>Owned</strong> the project solo, end to end: requirements, architecture, development, testing and on-premise deployment with <strong>open-source models</strong>, working closely with evaluators through iterative feedback.",
         "<strong>Designed</strong> and <strong>developed</strong> an end-to-end <strong>RAG</strong> pipeline on <strong>Dataiku DSS</strong>, using <strong>bge-m3</strong> embeddings in a <strong>Milvus</strong> vector database, <strong>hybrid search</strong> (dense and sparse, fused with <strong>Reciprocal Rank Fusion</strong>) and a <strong>reranking</strong> model to retrieve each supplier's evidence for every requirement.",
         "<strong>Implemented</strong> <strong>LLM</strong>-based compliance assessment with <strong>structured outputs</strong>, <strong>concurrent requests</strong> and citation verification, so every quote shown to evaluators is confirmed in its source document, guarding against <strong>hallucinations</strong>.",
         "<strong>Built</strong> a <strong>human-in-the-loop (HITL)</strong> review dashboard with a <strong>Python</strong> backend and <strong>JavaScript</strong> frontend.",
