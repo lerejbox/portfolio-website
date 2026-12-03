@@ -109,6 +109,8 @@ a { transition: color .15s, background-color .15s; }
 .project-details__content > [class^='project-details__showcase-img-cont'] img { max-height: 32rem; object-fit: contain; }
 .project-details__content-main { width: 100%; max-width: 76rem; }
 .project-details__content-title { color: var(--text); font-size: 2.5rem; font-weight: 750; line-height: 1.3; letter-spacing: -.025em; margin-bottom: 2rem; }
+.project-details__content-subtitle { color: var(--text); font-size: 1.9rem; font-weight: 700; line-height: 1.4; letter-spacing: -.015em; margin: 0 0 1.2rem; }
+.project-details__main-content-block + .project-details__main-content-block { margin-top: 4rem; }
 .project-details__tools-used { padding-top: 3rem; margin-bottom: 4rem; border-top: 1px solid var(--border); }
 .project-details__content-main .projects__row-content-desc,
 .project-details__content-main .projects__row-content-desc2,

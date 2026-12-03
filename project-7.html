@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>More Details on AI-Powered Tender Evaluation</title>
+    <meta name="description" content="Case study page of Project" />
+
+    <script src="./theme.js"></script>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/portfolio.css" />
+  </head>
+  <body>
+    <header class="site-header">
+  <div class="main-container site-header__inner">
+    <a class="site-name" href="./index.html"><img class="site-avatar" src="./assets/png/jobx.png" alt="" width="48" height="48" /><span>Jerel Ong</span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="./index.html#about">About</a>
+      <a href="./index.html#projects">Work</a>
+      <a href="./index.html#personal-projects">Projects</a>
+      <a class="social-link" href="https://www.linkedin.com/in/jerelong" aria-label="LinkedIn" title="LinkedIn"><img src="./assets/png/linkedin-ico.png" alt="" width="22" height="22" /></a>
+      <a class="social-link" href="https://github.com/lerejbox" aria-label="GitHub" title="GitHub"><img src="./assets/png/github-ico.png" alt="" width="22" height="22" /></a>
+      <button class="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch to light theme" hidden>
+        <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+        <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+    <main class="project-details">
+      <div class="main-container">
+        <div class="project-details__content">
+          <a class="project-back" href="./index.html#projects">← Projects</a>
+          <div class="project-details__desc">
+              <h1 class="project-details__content-title--big">AI-Powered Tender Evaluation</h1>
+              <p class="project-details__desc-para">
+                <strong>Role:</strong> AI Engineer<br><strong>Company:</strong> DSTA<br><strong>Project Date:</strong> Aug 2026 – Dec 2026
+              </p>
+            </div>
+          <div class="project-details__showcase-img-cont">
+            <img
+              src="./assets/jpeg/tender-eval-dashboard.jpg"
+              alt="Project Image"
+              class="project-details__showcase-img"
+            />
+          </div>
+          <div class="project-details__content-main">
+            
+            <div class="project-details__tools-used">
+              <h2 class="project-details__content-title">Project Overview</h2>
+              <p class="projects__row-content-desc2"><strong>An AI-powered web app that evaluates suppliers' tender documents against tender requirements, with cited evidence for every verdict.</strong></p><p class="projects__row-content-desc2">The solution applies Retrieval-Augmented Generation (RAG) and large language models (LLMs) on Dataiku DSS to search each supplier's documents for every requirement and assess compliance. Every quote the LLM cites is verified against its source document before it is shown, so evaluators never see a fabricated citation. A human-in-the-loop (HITL) review dashboard lets evaluation teams check the evidence, record their decisions and publish a shared evaluation together. Its alpha release is in use by evaluators.</p><p class="projects__row-content-desc2"><strong>NOTE:</strong> All screenshots use synthetic test data.</p>
+            </div>
+            
+            <div class="project-details__tools-used project-details__main-content">
+              <h2 class="project-details__content-title">Highlights</h2>
+              
+              <div class="project-details__main-content-block"><h4 class="project-details__content-subtitle">RAG pipeline with verified citations</h4>
+                <div class="project-details__showcase-img-cont3">
+                  <img
+                    src="./assets/svg/tender-eval-pipeline.svg"
+                    alt="Project Image"
+                    class="project-details__showcase-img"
+                  />
+                </div><p class="projects__row-content-desc2">Each requirement is assessed against each supplier's own documents, retrieved with hybrid search and reranking. Every quote the LLM cites is verified against its source before the result is kept, and only changed inputs are reassessed.</p></div><div class="project-details__main-content-block"><h4 class="project-details__content-subtitle">Human-in-the-loop review</h4>
+                <div class="project-details__showcase-img-cont3">
+                  <img
+                    src="./assets/jpeg/tender-eval-review.jpg"
+                    alt="Project Image"
+                    class="project-details__showcase-img"
+                  />
+                </div><p class="projects__row-content-desc2">Evaluators check the AI's cited evidence for every supplier and record their own decision alongside it.</p></div><div class="project-details__main-content-block"><h4 class="project-details__content-subtitle">Git-style collaboration with conflict resolution</h4>
+                <div class="project-details__showcase-img-cont3">
+                  <img
+                    src="./assets/jpeg/tender-eval-conflict.jpg"
+                    alt="Project Image"
+                    class="project-details__showcase-img"
+                  />
+                </div><p class="projects__row-content-desc2">Real-time co-editing like Google Docs was not possible within the platform's restricted dependencies, so collaboration was redesigned around a Git-style workflow: private drafts, publish and pull updates, and side-by-side conflict resolution.</p></div><div class="project-details__main-content-block"><h4 class="project-details__content-subtitle">LLM observability webapp</h4>
+                <div class="project-details__showcase-img-cont3">
+                  <img
+                    src="./assets/png/tender-eval-performance.png"
+                    alt="Project Image"
+                    class="project-details__showcase-img"
+                  />
+                </div><p class="projects__row-content-desc2">A separate webapp for developers that tracks failures, latency and LLM context usage from anonymous telemetry, so no tender content is ever exposed.</p></div>
+              
+            </div>
+            
+            
+            <div class="project-details__tools-used">
+              <h2 class="project-details__content-title">Key Contributions</h2>
+              <ul class="project-details__desc-list">
+                <li><strong>Owned</strong> the project solo, end to end: requirements, architecture, development, testing and on-prem delivery, from the RAG pipeline to the review dashboard.</li>
+                <li><strong>Designed</strong> and <strong>developed</strong> an end-to-end <strong>RAG</strong> pipeline on <strong>Dataiku DSS</strong>, using <strong>bge-m3</strong> embeddings in a <strong>Milvus</strong> vector database, <strong>hybrid search</strong> (dense and sparse, fused with <strong>Reciprocal Rank Fusion</strong>) and a <strong>reranking</strong> model to retrieve each supplier's evidence for every requirement.</li>
+                <li><strong>Implemented</strong> <strong>LLM</strong>-based compliance assessment with <strong>structured outputs</strong>, <strong>concurrent requests</strong> and citation verification, so every quote shown to evaluators is confirmed in its source document, guarding against <strong>hallucinations</strong>.</li>
+                <li><strong>Built</strong> a <strong>human-in-the-loop (HITL)</strong> review dashboard with a <strong>Python</strong> backend and <strong>JavaScript</strong> frontend.</li>
+                <li><strong>Proposed</strong> and <strong>implemented</strong> a Git-style collaboration workflow on <strong>PostgreSQL</strong> when real-time co-editing was ruled out by the platform's restricted dependencies.</li>
+                <li><strong>Optimized</strong> reassessment to run incrementally, reducing LLM calls and turnaround time when tender inputs change.</li>
+                <li><strong>Developed</strong> an <strong>LLM observability</strong> webapp that enables diagnosing production issues without access to confidential tender content.</li>
+              </ul>
+            </div>
+            
+            
+            <div class="project-details__tools-used">
+              <h2 class="project-details__content-title">Skills and Tools Used</h2>
+              <div class="skills">
+                <div class="skills__skill">Python</div>
+                <div class="skills__skill">RAG</div>
+                <div class="skills__skill">LLMs</div>
+                <div class="skills__skill">Dataiku DSS</div>
+                <div class="skills__skill">Hybrid Search</div>
+                <div class="skills__skill">Reranking</div>
+                <div class="skills__skill">Milvus</div>
+                <div class="skills__skill">JavaScript</div>
+                <div class="skills__skill">PostgreSQL</div>
+                <div class="skills__skill">LLM Observability</div>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

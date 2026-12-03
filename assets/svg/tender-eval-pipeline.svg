@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" font-family="Manrope, 'Segoe UI', Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#596477"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b5651d"/></marker>
+  </defs>
+  <rect width="1200" height="470" rx="16" fill="#f6f7f9"/>
+  <text x="40" y="52" font-size="22" font-weight="700" fill="#23272f">RAG pipeline with verified citations</text>
+
+  <!-- Prepare -->
+  <text x="40" y="100" font-size="12" font-weight="700" letter-spacing="1.5" fill="#087ea4">PREPARE</text>
+  <g font-size="15" fill="#23272f">
+    <rect x="40" y="116" width="250" height="86" rx="10" fill="#fff" stroke="#dce2e9"/>
+    <text x="60" y="150" font-weight="700">Upload</text>
+    <text x="60" y="176" fill="#46566a">Requirements and bids</text>
+
+    <rect x="330" y="116" width="250" height="86" rx="10" fill="#fff" stroke="#dce2e9"/>
+    <text x="350" y="150" font-weight="700">Extract and chunk</text>
+    <text x="350" y="176" fill="#46566a">By headings and tables</text>
+
+    <rect x="620" y="116" width="250" height="86" rx="10" fill="#fff" stroke="#dce2e9"/>
+    <text x="640" y="150" font-weight="700">Embed</text>
+    <text x="640" y="176" fill="#46566a">bge-m3 · Milvus</text>
+
+    <rect x="910" y="116" width="250" height="86" rx="10" fill="none" stroke="#dce2e9" stroke-dasharray="5 5"/>
+    <text x="930" y="150" font-weight="700">Incremental</text>
+    <text x="930" y="176" fill="#46566a">Only changes reassessed</text>
+  </g>
+  <path d="M290 159H326M580 159H616" stroke="#596477" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- Assess -->
+  <text x="40" y="262" font-size="12" font-weight="700" letter-spacing="1.5" fill="#087ea4">ASSESS</text>
+  <g font-size="15" fill="#23272f">
+    <rect x="40" y="278" width="250" height="86" rx="10" fill="#fff" stroke="#dce2e9"/>
+    <text x="60" y="312" font-weight="700">Retrieve</text>
+    <text x="60" y="338" fill="#46566a">Hybrid search + reranking</text>
+
+    <rect x="330" y="278" width="250" height="86" rx="10" fill="#fff" stroke="#dce2e9"/>
+    <text x="350" y="312" font-weight="700">LLM assessment</text>
+    <text x="350" y="338" fill="#46566a">Verdict with quotes</text>
+
+    <rect x="620" y="278" width="250" height="86" rx="10" fill="#fff" stroke="#087ea4" stroke-width="2"/>
+    <text x="640" y="312" font-weight="700">Citation verification</text>
+    <text x="640" y="338" fill="#46566a">Quotes checked at source</text>
+
+    <rect x="910" y="278" width="250" height="86" rx="10" fill="#e6f3f7" stroke="#087ea4"/>
+    <text x="930" y="312" font-weight="700">Cited result</text>
+    <text x="930" y="338" fill="#46566a">For human review</text>
+  </g>
+  <path d="M745 202V240H250V274" fill="none" stroke="#596477" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M290 321H326M580 321H616M870 321H906" stroke="#596477" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- Retry loop -->
+  <path d="M745 364V404H455V368" fill="none" stroke="#b5651d" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#r)"/>
+  <text x="470" y="430" font-size="14" fill="#8a4b12">Retries with fallback status</text>
+</svg>
