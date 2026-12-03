@@ -405,6 +405,89 @@
       "futureDevelopment": [],
       "skills": [],
       "links": []
+    },
+    {
+      "projectId": 1796310207353,
+      "heroImage": "./assets/jpeg/tender-eval-dashboard.jpg",
+      "meta": {
+        "role": "AI Engineer",
+        "company": "DSTA",
+        "projectType": "",
+        "projectDate": "Aug 2026 – Dec 2026"
+      },
+      "overview": [
+        {
+          "type": "paragraph",
+          "content": "<strong>An AI-powered web app that evaluates suppliers' tender documents against tender requirements, with cited evidence for every verdict.</strong>"
+        },
+        {
+          "type": "paragraph",
+          "content": "The solution applies Retrieval-Augmented Generation (RAG) and large language models (LLMs) on Dataiku DSS to search each supplier's documents for every requirement and assess compliance. Every quote the LLM cites is verified against its source document before it is shown, so evaluators never see a fabricated citation. A human-in-the-loop (HITL) review dashboard lets evaluation teams check the evidence, record their decisions and publish a shared evaluation together. Its alpha release is in use by evaluators."
+        },
+        {
+          "type": "note",
+          "content": "All screenshots use synthetic test data."
+        }
+      ],
+      "mainContent": {
+        "title": "Highlights",
+        "description": "",
+        "blocks": [
+          {
+            "subtitle": "RAG pipeline with verified citations",
+            "image": {
+              "src": "./assets/svg/tender-eval-pipeline.svg"
+            },
+            "description": "Each requirement is assessed against each supplier's own documents, retrieved with hybrid search and reranking. Every quote the LLM cites is verified against its source before the result is kept, and only changed inputs are reassessed."
+          },
+          {
+            "subtitle": "Human-in-the-loop review",
+            "image": {
+              "src": "./assets/jpeg/tender-eval-review.jpg"
+            },
+            "description": "Evaluators check the AI's cited evidence for every supplier and record their own decision alongside it."
+          },
+          {
+            "subtitle": "Git-style collaboration with conflict resolution",
+            "image": {
+              "src": "./assets/jpeg/tender-eval-conflict.jpg"
+            },
+            "description": "Real-time co-editing like Google Docs was not possible within the platform's restricted dependencies, so collaboration was redesigned around a Git-style workflow: private drafts, publish and pull updates, and side-by-side conflict resolution."
+          },
+          {
+            "subtitle": "LLM observability webapp",
+            "image": {
+              "src": "./assets/png/tender-eval-performance.png"
+            },
+            "description": "A separate webapp for developers that tracks failures, latency and LLM context usage from anonymous telemetry, so no tender content is ever exposed."
+          }
+        ],
+        "conclusion": ""
+      },
+      "additionalImages": [],
+      "keyContributions": [
+        "<strong>Owned</strong> the project solo, end to end: requirements, architecture, development, testing and on-prem delivery, from the RAG pipeline to the review dashboard.",
+        "<strong>Designed</strong> and <strong>developed</strong> an end-to-end <strong>RAG</strong> pipeline on <strong>Dataiku DSS</strong>, using <strong>bge-m3</strong> embeddings in a <strong>Milvus</strong> vector database, <strong>hybrid search</strong> (dense and sparse, fused with <strong>Reciprocal Rank Fusion</strong>) and a <strong>reranking</strong> model to retrieve each supplier's evidence for every requirement.",
+        "<strong>Implemented</strong> <strong>LLM</strong>-based compliance assessment with <strong>structured outputs</strong>, <strong>concurrent requests</strong> and citation verification, so every quote shown to evaluators is confirmed in its source document, guarding against <strong>hallucinations</strong>.",
+        "<strong>Built</strong> a <strong>human-in-the-loop (HITL)</strong> review dashboard with a <strong>Python</strong> backend and <strong>JavaScript</strong> frontend.",
+        "<strong>Proposed</strong> and <strong>implemented</strong> a Git-style collaboration workflow on <strong>PostgreSQL</strong> when real-time co-editing was ruled out by the platform's restricted dependencies.",
+        "<strong>Optimized</strong> reassessment to run incrementally, reducing LLM calls and turnaround time when tender inputs change.",
+        "<strong>Developed</strong> an <strong>LLM observability</strong> webapp that enables diagnosing production issues without access to confidential tender content."
+      ],
+      "futureDevelopment": [],
+      "skills": [
+        "Python",
+        "RAG",
+        "LLMs",
+        "Dataiku DSS",
+        "Hybrid Search",
+        "Reranking",
+        "Milvus",
+        "JavaScript",
+        "PostgreSQL",
+        "LLM Observability"
+      ],
+      "links": []
     }
   ]
 }

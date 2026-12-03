@@ -20,7 +20,11 @@ const header = `<header class="site-header">
   </div>
 </header>`;
 
+// A project's section is "work" or "personal"; without one, the first three are work.
+const isWork = (project, index) => project.section ? project.section === 'work' : index < 3;
+
 function renderProjects(projects, details = []) {
+  const work = projects.map(isWork);
   const cards = projects.map((project, index) => {
     const detail = details.find(item => item.projectId === project.id) || {};
     const meta = detail.meta || {};
@@ -30,7 +34,7 @@ function renderProjects(projects, details = []) {
       item.type === 'note' && /no longer maintained/i.test(item.content));
     const description = /<p[\s>]/i.test(project.description)
       ? project.description : `<p>${project.description}</p>`;
-    return `<article class="project-card${index < 3 ? ' project-card--selected' : ''}">
+    return `<article class="project-card${work[index] ? ' project-card--selected' : ''}">
       <a class="project-card__image" href="${escapeHtml(project.detailPage)}" tabindex="-1" aria-hidden="true">
         <img src="${escapeHtml(project.image)}" alt="" loading="lazy" />
       </a>
@@ -46,10 +50,10 @@ function renderProjects(projects, details = []) {
   return `<section id="projects" class="projects sec-pad">
   <div class="main-container">
     <div class="section-heading"><h2>Work experiences</h2></div>
-    <div class="selected-projects">${cards.slice(0, 3).join('\n')}</div>
+    <div class="selected-projects">${cards.filter((_, i) => work[i]).join('\n')}</div>
     <div id="personal-projects" class="section-heading section-heading--other"><h2>Personal projects</h2></div>
-    ${cards.length > 3 ? `
-    <div class="other-projects">${cards.slice(3).join('\n')}</div>` : ''}
+    ${work.includes(false) ? `
+    <div class="other-projects">${cards.filter((_, i) => !work[i]).join('\n')}</div>` : ''}
   </div>
 </section>`;
 }

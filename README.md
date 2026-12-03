@@ -24,8 +24,10 @@ Netlify hosting and build settings can stay as they are.
 - `css/portfolio.css` contains the shared portfolio layout and responsive styles.
   It loads after the generated `css/style.css`, so Sass compilation preserves it.
 - `dev-server/portfolio-layout.js` provides the shared navigation, profile icons,
-  and project cards used by the editor. The first three projects in the editor's
-  order appear under Work experiences; the remainder appear under Personal projects.
+  and project cards used by the editor. Each project's `section` field in
+  `data/projects.json` (`work` or `personal`) places it under Work experiences or
+  Personal projects, in the editor's order. A project without one falls back to
+  position: the first three are work.
 - The header pairs a circular profile photo with the name and provides LinkedIn
   and GitHub icon links. There is no footer. The homepage opens with About. The technical
   stack follows the project sections. Navigation links follow that reading order.
