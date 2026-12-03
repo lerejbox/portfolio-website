@@ -3,7 +3,7 @@
     {
       "id": 1796310207353,
       "title": "AI-Powered Tender Evaluation",
-      "description": "<p><strong>An AI-powered web app that evaluates suppliers' tender documents against tender requirements, with cited evidence for every verdict.</strong></p><p>The solution applies Retrieval-Augmented Generation (RAG) and large language models (LLMs) on Dataiku DSS to search each supplier's documents for every requirement and assess compliance. Every quote the LLM cites is verified against its source document before it is shown, so evaluators never see a fabricated citation. A human-in-the-loop (HITL) review dashboard lets evaluation teams check the evidence, record their decisions and publish a shared evaluation together. Its alpha release is in use by evaluators.</p>",
+      "description": "<p><strong>An AI-powered web app that evaluates suppliers' tender documents against tender requirements, with cited evidence for every verdict.</strong></p><p>The solution applies Retrieval-Augmented Generation (RAG) and large language models (LLMs) on Dataiku DSS to search each supplier's documents for every requirement and assess compliance. Every quote the LLM cites is verified against its source document before it is shown, so evaluators never see a fabricated citation. A human-in-the-loop (HITL) review dashboard lets evaluation teams check the evidence, record their decisions and publish a shared evaluation together. It was developed in close collaboration with evaluators through iterative feedback.</p>",
       "image": "./assets/svg/dsta_logo.svg",
       "imageStyle": "width: 300px; height: auto; display: block; margin: auto;",
       "centerImage": true,
